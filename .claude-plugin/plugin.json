@@ -1,0 +1,16 @@
+{
+  "name": "tira-prova",
+  "displayName": "Tira-Prova",
+  "version": "1.0.0",
+  "description": "Caderno de estudos interativo a partir dos seus slides, listas e provas antigas, e funciona sem internet: explicação, método do professor, questões passo a passo e treino de revisão. Turns course material into an interactive offline study notebook.",
+  "author": {
+    "name": "Cezar Augusto Duda"
+  },
+  "license": "MIT",
+  "keywords": [
+    "estudos",
+    "education",
+    "study",
+    "exam-prep"
+  ]
+}
