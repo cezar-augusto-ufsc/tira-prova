@@ -1,0 +1,16 @@
+{
+  "name": "tira-prova",
+  "owner": {
+    "name": "Cezar Augusto Duda"
+  },
+  "metadata": {
+    "description": "Tira-Prova: caderno de estudos interativo feito a partir do seu material."
+  },
+  "plugins": [
+    {
+      "name": "tira-prova",
+      "source": "./",
+      "description": "Caderno de estudos interativo a partir dos seus slides, listas e provas antigas."
+    }
+  ]
+}
