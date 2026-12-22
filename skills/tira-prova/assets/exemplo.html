@@ -1,0 +1,77 @@
+<!-- Exemplo completo e pequeno. Mostra todos os componentes. Copie a estrutura, não o assunto. -->
+<header class="folha capa">
+<h1>Movimento com aceleração constante</h1>
+<p class="lead">Prova curta de MUV e lançamento vertical. Se só tiver 20 minutos, leia o mapa, os métodos M1 e M2 e faça a Q3.</p>
+<ul class="legenda" aria-label="O que cada caneta quer dizer">
+<li class="cx-t formula">fórmula</li><li class="cx-t alerta">pegadinha</li><li class="cx-t confere">conferência</li><li class="cx-t prof">jeito do professor</li>
+</ul>
+</header>
+{{BARRA}}
+<main class="folha">
+<section id="mapa" data-nav="Mapa">
+<h2>O que está acontecendo</h2>
+<p>Uma bola jogada pra cima perde 10 m/s de velocidade a cada segundo. Ela para por um instante no alto e volta ganhando os mesmos 10 m/s por segundo. Toda a matéria sai dessa ideia: <strong>a velocidade muda sempre no mesmo ritmo</strong>.</p>
+<p>Mexa na velocidade inicial antes de ler as fórmulas. Tente prever: se ela dobrar, a altura também dobra?</p>
+<div class="sim">
+<label for="v0">Velocidade inicial: <output id="v0o">20</output> m/s</label><input type="range" id="v0" min="5" max="30" step="5" value="20">
+<svg id="graf" viewBox="0 0 400 240" role="img" aria-label="Altura em função do tempo"></svg>
+<p id="leitura"></p>
+</div>
+</section>
+<section id="metodos" data-nav="Métodos">
+<h2>Fórmulas e métodos</h2>
+<div class="cx formula"><b class="cx-t">as três equações</b>
+\[ v=v_0+at \]
+\[ x=x_0+v_0t+\tfrac12at^2 \]
+\[ v^2=v_0^2+2a\,\Delta x \]
+<dl class="vars"><dt>\(v_0,\ v\)</dt><dd>velocidade no início e no fim (m/s)</dd><dt>\(a\)</dt><dd>aceleração, com sinal (m/s²)</dd><dt>\(\Delta x\)</dt><dd>deslocamento (m)</dd></dl></div>
+<p>A terceira é a primeira com o tempo eliminado. Por isso ela serve quando o enunciado não fala de tempo.</p>
+<article class="metodo" id="m1"><h3><span class="mt">M1</span> Escolher a equação</h3>
+<p class="quando"><strong>Use quando:</strong> o movimento tem aceleração constante e falta uma grandeza.</p>
+<ol><li>Desenhe o eixo e marque o sentido positivo.</li><li>Liste o que o enunciado dá e o que ele pede.</li><li>Veja qual grandeza não aparece em lugar nenhum. Use a equação que não tem essa grandeza.</li></ol></article>
+<article class="metodo" id="m2"><h3><span class="mt">M2</span> Ponto mais alto</h3>
+<p class="quando"><strong>Use quando:</strong> pedem altura máxima ou tempo de subida.</p>
+<ol><li>No alto, \(v=0\).</li><li>Com o eixo pra cima, \(a=-g\).</li><li>Volte pro M1.</li></ol></article>
+<div class="cx prof"><b class="cx-t">jeito do professor</b><p>Ele usa \(g=10\ \mathrm{m/s^2}\) e desconta ponto de quem não desenha o eixo (Aula 2, slide 7).</p></div>
+<div class="cx alerta"><b class="cx-t">pegadinha</b><p>No ponto mais alto a velocidade é zero, mas a aceleração continua \(-g\). Se ela também fosse zero, a bola ficaria parada no ar.</p></div>
+<details class="lembrar"><summary>Sem olhar: por que a equação sem o tempo serve pra altura máxima?</summary><p>Porque o enunciado dá \(v_0\), você sabe que \(v=0\) e \(a=-g\), e ninguém falou de tempo.</p></details>
+</section>
+<section id="questoes" data-nav="Questões">
+<h2>Questões</h2>
+<article class="q" id="q1" data-tema="vertical"><header><h3>Q1 · Exemplo guiado</h3><span class="fonte">Lista 1, nº 4</span></header>
+<div class="enun"><p>Uma bola é lançada pra cima a 20 m/s. Qual a altura máxima? Use \(g=10\ \mathrm{m/s^2}\).</p></div>
+<ol class="dicas"><li>Quanto vale a velocidade no alto?</li><li>O enunciado fala de tempo?</li></ol>
+<ol class="passos">
+<li>Eixo pra cima. No alto \(v=0\), e a gravidade aponta pra baixo: \(a=-10\). <a class="mt" href="#m2">M2</a></li>
+<li>O tempo não aparece, então uso a equação sem \(t\). <a class="mt" href="#m1">M1</a> \[ 0=20^2+2(-10)\Delta x \]</li>
+<li>Isolo o deslocamento. \[ \Delta x=\frac{400}{20}=20\ \mathrm m \]</li></ol>
+<div class="resp"><p><strong>Altura máxima: 20 m.</strong> Confere: a subida dura 2 s com velocidade média de 10 m/s, o que dá 20 m.</p></div>
+<p class="porque">Explique em voz alta: por que o sinal de \(a\) é negativo mesmo com a bola subindo?</p></article>
+<article class="q" id="q2" data-tema="horizontal"><header><h3>Q2 · Complete</h3><span class="fonte">Lista 1, nº 2</span></header>
+<div class="enun"><p>Um carro sai do repouso com \(a=3\ \mathrm{m/s^2}\). Quanto ele anda em 6 s?</p></div>
+<ol class="passos">
+<li>Dados: \(v_0=0\), \(a=3\), \(t=6\). Não aparece a velocidade final. <a class="mt" href="#m1">M1</a></li>
+<li>A equação sem \(v\) é <span class="lacuna">\(x=v_0t+\tfrac12at^2\)</span>.</li>
+<li>Substituindo: <span class="lacuna">\(\tfrac12\cdot3\cdot36=54\ \mathrm m\)</span>.</li></ol>
+<div class="resp"><p><strong>54 m.</strong> Confere: a velocidade final é 18 m/s, a média é 9 m/s, e 9 × 6 = 54.</p></div></article>
+<article class="q" id="q3" data-tema="horizontal"><header><h3>Q3 · Por sua conta</h3><span class="fonte">Questão nova, no estilo da lista</span></header>
+<div class="enun"><p>Um carro a 30 m/s freia de modo uniforme e para em 5 s. Que distância ele percorre freando?</p></div>
+<ol class="dicas"><li>Primeiro ache a aceleração.</li></ol>
+<ol class="passos"><li>\(0=30+5a\), então \(a=-6\ \mathrm{m/s^2}\). <a class="mt" href="#m1">M1</a></li><li>\(\Delta x=30\cdot5-\tfrac12\cdot6\cdot25=75\ \mathrm m\).</li></ol>
+<div class="resp"><p><strong>75 m.</strong> Confere: velocidade média de 15 m/s por 5 s.</p></div></article>
+</section>
+<section id="treino" data-nav="Treino" data-treino>
+<h2>Treino misto</h2>
+<p>Tente no papel antes de abrir a resolução. O sorteio mistura os assuntos, porque na prova ninguém avisa qual método usar.</p>
+</section>
+</main>
+<footer class="folha"><p>Feito a partir da Lista 1 e da Aula 2.</p></footer>
+<script>
+{const r=document.getElementById('v0'),g=document.getElementById('graf');
+const d=()=>{const v=+r.value,T=v/5,X=t=>36+t/6*340,Y=h=>205-h/45*185;let p='';for(let i=0;i<=60;i++){const t=T*i/60;p+=(i?'L':'M')+X(t).toFixed(1)+' '+Y(v*t-5*t*t).toFixed(1)}
+const tx=(x,y,s,a='middle',c='var(--mut)')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="15" fill="${c}">${s}</text>`;
+let e=`<path d="M36 12V205H392" fill="none" stroke="var(--mut)"/>`;for(let i=1;i<=6;i++)e+=tx(X(i),228,i+' s');for(const h of [20,40])e+=tx(30,Y(h)+5,h,'end');
+g.innerHTML=e+`<path d="${p}" fill="none" stroke="var(--azul)" stroke-width="3"/><circle cx="${X(T/2)}" cy="${Y(v*v/20)}" r="6" fill="var(--verm)"/>`;
+document.getElementById('v0o').value=v;document.getElementById('leitura').textContent=`Sobe por ${(v/10).toLocaleString('pt-BR')} s e chega a ${(v*v/20).toLocaleString('pt-BR')} m.`};
+r.oninput=d;d()}
+</script>
